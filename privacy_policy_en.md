@@ -101,6 +101,3 @@ Questions about this Privacy Policy or the App:
 
 ---
 
-## Hosting note (not part of the public page)
-
-Publish this document as a public HTTPS page and paste that URL into Google Play Console → App content → Privacy policy. Suitable hosts: GitHub Pages, your own site, or any static page host. Remove this “Hosting note” section from the public copy.
